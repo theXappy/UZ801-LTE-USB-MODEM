@@ -27,6 +27,9 @@ Part=206  version=1.0
 ```
 
 ## Table of Contents
+### 📶 WiFi
+1. [Connecting to a WiFi Network (Client/STA Mode)](WiFi_Client_Mode.md) — Switch from hotspot to WiFi client via ADB
+
 ### 🌐 Web App & ADB
 1. [Blackbox Web App UI + API Research](Web_Interface.md)
 2. [Whitebox Web Server via ADB exploration](Web_Server_ADB_exploration.md)
