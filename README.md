@@ -32,6 +32,9 @@ Part=206  version=1.0
 2. [Whitebox Web Server via ADB exploration](Web_Server_ADB_exploration.md)
 3. [Replacing the Web Server (or any APK) by abusing test-keys (Part 1)](https://www.blinkenlights.ch/ccms/posts/aliexpress-lte-1/) [[Part 2](https://www.blinkenlights.ch/ccms/posts/aliexpress-lte-2/)] (by adrian-bl)
    - Their device doesn't look the same (+ I had root on by default) but mine also deployed test-keys so the same logic applies.
+4. Persistent ADB over WiFi
+   - Usually ADB over Wifi is enabled by first connecting the device via USB and running (on PC) `adb tcpip 5555`. This won't survive a reboot.
+   - Alternatively, you can use (on Android) `setprop persist.adb.tcp.port 5555`. That one will. Follow with `adb connect <device-ip>:5555` on PC to access it.
 
 ### ☎️ Modem
 1. [Modem drivers for Windows + AT Commands communication](Modem_AT_Commands.md)
