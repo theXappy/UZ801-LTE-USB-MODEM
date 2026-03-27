@@ -265,11 +265,21 @@ def get_current_mode():
         # Check if actually connected
         status = adb(f"{WPA_CLI} status", check=False)
         if "wpa_state=COMPLETED" in status:
+            ssid = None
+            ip = None
             for line in status.splitlines():
                 if line.startswith("ssid="):
                     ssid = line.split("=", 1)[1]
-                    return f"Client (STA) — connected to '{ssid}'"
-            return "Client (STA) — connected"
+                elif line.startswith("ip_address="):
+                    ip = line.split("=", 1)[1]
+            if ssid and ip:
+                return f"Client (STA) — connected to '{ssid}'\n  IP: {ip}"
+            elif ssid:
+                return f"Client (STA) — connected to '{ssid}'"
+            elif ip:
+                return f"Client (STA) — connected\n  IP: {ip}"
+            else:
+                return "Client (STA) — connected"
         return "Client (STA) — not connected"
     else:
         return "Unknown"
