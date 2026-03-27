@@ -27,8 +27,6 @@ Part=206  version=1.0
 ```
 
 ## Table of Contents
-### 📶 WiFi
-1. [Connecting to a WiFi Network (Client/STA Mode)](WiFi_Client_Mode.md) — Switch from hotspot to WiFi client via ADB
 
 ### 🌐 Web App & ADB
 1. [Blackbox Web App UI + API Research](Web_Interface.md)
@@ -48,6 +46,11 @@ Part=206  version=1.0
 2. [View & Control Device "Display" via adbcontrol](https://github.com/AlienWolfX/UZ801-USB_MODEM?tab=readme-ov-file#view-device-display) (by AlienWolfX)
 3. [Change UI Language to English](https://www.youtube.com/watch?v=8krFZxOXuiE)
    - I tried u0d7i's way and it didn't work for me. Using the Settings app via remote control did.
+
+### 📶 WiFi
+1. [Connecting to a WiFi Network (Client/STA Mode)](WiFi_Client_Mode.md)
+   - Switch from hotspot to WiFi client via ADB
+2. [Use this device to send Wake-over-LAN packets](wol.md)
 
 ### 🪄 Firmware Backup/Flashing
 1. [SuperSU, EDL, FW Dump/Restore, Installing OpenWRT/Debian](https://github.com/AlienWolfX/UZ801-USB_MODEM) (by AlienWolfX)
